@@ -553,7 +553,7 @@
               ]
             }
           },
-          "end": "(?<=\\))$|(?<=})$|(?<=$)",
+          "end": "(?<!\\()$",
           "patterns": [
             {
               "name": "struct-method.import-expression.templ",

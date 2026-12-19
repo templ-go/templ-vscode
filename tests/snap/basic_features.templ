@@ -10,6 +10,9 @@ templ Greeting(
 	{{ person.Name = "Bob" }}
 	<div class="greeting">
 		@Hello(person.Name)
+		@Hello(
+			"World",
+		)
 	</div>
 }
 
