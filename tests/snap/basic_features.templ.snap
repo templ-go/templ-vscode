@@ -75,6 +75,20 @@
 #               ^ source.templ html-template.templ block.html-template.templ import-expression.templ params.import-expression.templ punctuation.separator.dot-access.go
 #                ^^^^ source.templ html-template.templ block.html-template.templ import-expression.templ params.import-expression.templ variable.other.property.go
 #                    ^ source.templ html-template.templ block.html-template.templ import-expression.templ params.import-expression.templ punctuation.definition.end.bracket.round.go
+>		@Hello(
+#^^ source.templ html-template.templ block.html-template.templ
+#  ^ source.templ html-template.templ block.html-template.templ import-expression.templ keyword.control.go
+#   ^^^^^ source.templ html-template.templ block.html-template.templ import-expression.templ
+#        ^ source.templ html-template.templ block.html-template.templ import-expression.templ punctuation.definition.begin.bracket.round.go
+>			"World",
+#^^^ source.templ html-template.templ block.html-template.templ import-expression.templ params.import-expression.templ
+#   ^ source.templ html-template.templ block.html-template.templ import-expression.templ params.import-expression.templ string.quoted.double.go punctuation.definition.string.begin.go
+#    ^^^^^ source.templ html-template.templ block.html-template.templ import-expression.templ params.import-expression.templ string.quoted.double.go
+#         ^ source.templ html-template.templ block.html-template.templ import-expression.templ params.import-expression.templ string.quoted.double.go punctuation.definition.string.end.go
+#          ^ source.templ html-template.templ block.html-template.templ import-expression.templ params.import-expression.templ punctuation.other.comma.go
+>		)
+#^^ source.templ html-template.templ block.html-template.templ import-expression.templ params.import-expression.templ
+#  ^ source.templ html-template.templ block.html-template.templ import-expression.templ params.import-expression.templ punctuation.definition.end.bracket.round.go
 >	</div>
 #^ source.templ html-template.templ block.html-template.templ
 # ^^ source.templ html-template.templ block.html-template.templ meta.tag.block.any.html punctuation.definition.tag.begin.html
